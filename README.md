@@ -15,7 +15,13 @@ We build **$FORGE**: a one-screen arcade shooter that runs in the browser, with 
 
 ### Building: Starforge Arena
 
-**$FORGE** is a token on Elysium, the Hyperliquid L2, that has not launched yet, with a real game behind it. Pick a hull, hold the forge against the swarm, break a boss every forty seconds and push your best run onto the shared board.
+**$FORGE** is a token on Elysium, the Hyperliquid L2, with a real game behind it. Pick a hull, hold the forge against the swarm, break a boss every forty seconds and push your best run onto the shared board.
+
+**CA · Elysium (Hyperliquid L2)**
+
+```
+0xe560fea158bb70d8f7953f410522c7e45c75ba1d
+```
 
 <p>
   <a href="https://github.com/forgeonhl/forgeonelysium"><img src="assets/btn-source.svg" alt="Source" /></a>
@@ -62,4 +68,4 @@ A run only counts if it started on the server at least as long ago as it lasted,
 ![Caddy](https://img.shields.io/badge/Caddy-161514?style=flat-square&logo=caddy&logoColor=97FCE4)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-161514?style=flat-square&logo=githubactions&logoColor=97FCE4)
 
-<sub>$FORGE has not launched. It is a memecoin with no intrinsic value or expectation of financial return. Nothing here is financial advice.</sub>
+<sub>$FORGE is a memecoin with no intrinsic value or expectation of financial return. Nothing here is financial advice.</sub>
