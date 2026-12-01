@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/forgeonsol/forgeonelysium"><img src="https://raw.githubusercontent.com/forgeonsol/forgeonelysium/main/.github/media/landing.png" alt="$FORGE · Starforge Arena. A browser arcade shooter with a live pilot leaderboard." /></a>
+  <a href="https://github.com/forgeonhl/forgeonelysium"><img src="https://raw.githubusercontent.com/forgeonhl/forgeonelysium/main/.github/media/landing.png" alt="$FORGE · Starforge Arena. A browser arcade shooter with a live pilot leaderboard." /></a>
 </p>
 
 ### hey, we're Starforge
@@ -18,9 +18,9 @@ We build **$FORGE**: a one-screen arcade shooter that runs in the browser, with 
 **$FORGE** is a token on Elysium, the Hyperliquid L2, that has not launched yet, with a real game behind it. Pick a hull, hold the forge against the swarm, break a boss every forty seconds and push your best run onto the shared board.
 
 <p>
-  <a href="https://github.com/forgeonsol/forgeonelysium"><img src="assets/btn-source.svg" alt="Source" /></a>
-  <a href="https://github.com/forgeonsol/forgeonelysium#run-locally"><img src="assets/btn-run.svg" alt="Run locally" /></a>
-  <a href="https://github.com/forgeonsol/forgeonelysium/blob/main/docs/security.md"><img src="assets/btn-security.svg" alt="Security" /></a>
+  <a href="https://github.com/forgeonhl/forgeonelysium"><img src="assets/btn-source.svg" alt="Source" /></a>
+  <a href="https://github.com/forgeonhl/forgeonelysium#run-locally"><img src="assets/btn-run.svg" alt="Run locally" /></a>
+  <a href="https://github.com/forgeonhl/forgeonelysium/blob/main/docs/security.md"><img src="assets/btn-security.svg" alt="Security" /></a>
 </p>
 
 #### How a run reaches the board
@@ -38,9 +38,9 @@ A run only counts if it started on the server at least as long ago as it lasted,
 
 <table>
   <tr>
-    <td width="33%"><a href="https://github.com/forgeonsol/forgeonelysium"><img src="https://raw.githubusercontent.com/forgeonsol/forgeonelysium/main/.github/media/game.png" alt="Arena" /></a></td>
-    <td width="33%"><a href="https://github.com/forgeonsol/forgeonelysium"><img src="https://raw.githubusercontent.com/forgeonsol/forgeonelysium/main/.github/media/leaderboard.png" alt="Leaderboard" /></a></td>
-    <td width="33%"><a href="https://github.com/forgeonsol/forgeonelysium"><img src="https://raw.githubusercontent.com/forgeonsol/forgeonelysium/main/.github/media/hangar.png" alt="Hangar" /></a></td>
+    <td width="33%"><a href="https://github.com/forgeonhl/forgeonelysium"><img src="https://raw.githubusercontent.com/forgeonhl/forgeonelysium/main/.github/media/game.png" alt="Arena" /></a></td>
+    <td width="33%"><a href="https://github.com/forgeonhl/forgeonelysium"><img src="https://raw.githubusercontent.com/forgeonhl/forgeonelysium/main/.github/media/leaderboard.png" alt="Leaderboard" /></a></td>
+    <td width="33%"><a href="https://github.com/forgeonhl/forgeonelysium"><img src="https://raw.githubusercontent.com/forgeonhl/forgeonelysium/main/.github/media/hangar.png" alt="Hangar" /></a></td>
   </tr>
   <tr>
     <td><code>arena</code><br/>Swarm, shards, bosses.</td>
